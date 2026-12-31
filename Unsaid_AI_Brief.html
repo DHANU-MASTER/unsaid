@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Unsaid — AI Emotional Support Platform Brief</title>
+  <style>
+    @page { size: A4; margin: 18mm 18mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #141824;
+      background: #ffffff;
+      line-height: 1.5;
+      font-size: 10.5pt;
+    }
+    .header {
+      border-bottom: 2px solid #5B3DF5;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+    .brand {
+      font-size: 26pt;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: #0B1020;
+    }
+    .tagline {
+      font-size: 10pt;
+      color: #5B3DF5;
+      font-style: italic;
+      margin-top: 2px;
+    }
+    .meta {
+      text-align: right;
+      font-size: 8.5pt;
+      color: #5A6275;
+    }
+    h2 {
+      font-size: 11.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #5B3DF5;
+      margin: 16px 0 6px;
+      border-bottom: 1px solid #E5E7F0;
+      padding-bottom: 3px;
+    }
+    ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+    li { margin-bottom: 4px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 6px;
+      font-size: 9.5pt;
+    }
+    th, td {
+      text-align: left;
+      padding: 6px 8px;
+      border: 1px solid #E5E7F0;
+    }
+    th {
+      background: #F4F2FF;
+      color: #0B1020;
+      font-weight: 600;
+    }
+    .footer {
+      margin-top: 24px;
+      padding-top: 10px;
+      border-top: 1px solid #E5E7F0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5pt;
+      color: #6B7280;
+    }
+    .badge {
+      display: inline-block;
+      background: #F4F2FF;
+      color: #5B3DF5;
+      padding: 1px 6px;
+      border-radius: 99px;
+      font-size: 8.5pt;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div>
+      <div class="brand">UNSAID</div>
+      <div class="tagline">"A stranger can sometimes heal what familiar people cannot."</div>
+    </div>
+    <div class="meta">
+      <div>Project Brief · Point-to-Point</div>
+      <div>AI Emotional Support Platform</div>
+    </div>
+  </div>
+
+  <h2>1. Vision &amp; Core Concept</h2>
+  <ul>
+    <li><strong>Purpose:</strong> An anonymous, dark-luxury AI emotional support sanctuary where users speak freely without fear of judgment.</li>
+    <li><strong>Experience:</strong> Blends a cinematic startup product, a private digital diary, and an intimate late-night conversation.</li>
+    <li><strong>Disclaimer:</strong> Unsaid is an AI companion — <em>not</em> a licensed therapist, medical professional, or emergency service.</li>
+  </ul>
+
+  <h2>2. Core Pages &amp; User Flow</h2>
+  <ul>
+    <li><strong>Landing Page:</strong> Full-screen midnight hero, oversized headline (<em>"Sometimes, strangers understand us better."</em>), ambient human-inspired visuals, and <em>"Enter Your Safe Space"</em> CTA.</li>
+    <li><strong>Identity Page:</strong> Asks <em>"What should we call you?"</em> — nickname-based or fully anonymous entry with zero personal data required.</li>
+    <li><strong>Emotional Space:</strong> Full-viewport chat (no traditional sidebar), emotion-responsive ambient lighting, animated <strong>Presence Orb</strong>, photo/video upload, voice recording, and Live Voice Sanctuary.</li>
+    <li><strong>Mood Intelligence:</strong> Subtle detected emotion cues (text + opt-in OpenCV), confidence bar, mood timeline, gentle suggestions, and one-click mood correction.</li>
+    <li><strong>Quiet Tools (Sanctuary):</strong> Daily Check-in, private browser-local Mood Journal, mood-matched Music Suggestions, and Virtual Hug animation.</li>
+    <li><strong>Privacy &amp; Security Drawer:</strong> Consent toggles (mood, camera, mic, memory), saved memory manager, chat history clearing, token-revoking logout, and full data erasure.</li>
+  </ul>
+
+  <h2>3. AI Capabilities &amp; Safety</h2>
+  <ul>
+    <li><strong>Dynamic Gemini Routing:</strong> Single <code>GEMINI_API_KEY</code> auto-discovers live models via <code>/v1beta/models</code> and fails over seamlessly across <code>gemini-2.5-flash</code>, <code>gemini-2.5-flash-lite</code>, <code>gemini-2.5-pro</code>, and <code>gemini-2.0-flash</code>.</li>
+    <li><strong>Multi-Provider Cluster:</strong> Automatic failover across Google Gemini → NVIDIA NIM → OpenRouter → OpenAI → built-in empathetic fallback.</li>
+    <li><strong>Conversation Modes:</strong> Real-time switching between <strong>Listening</strong>, <strong>Comfort</strong>, <strong>Advice</strong>, and <strong>Distraction</strong> modes.</li>
+    <li><strong>Opt-in Persistent Memory:</strong> Explicit user consent required; encrypted at rest; AI never invents or assumes memories.</li>
+    <li><strong>Crisis Safety Layer:</strong> Detects self-harm/crisis language and immediately surfaces <strong>988</strong>, <strong>741741</strong>, and <strong>findahelpline.com</strong>.</li>
+  </ul>
+
+  <h2>4. Technical Architecture</h2>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 24%;">Layer</th>
+        <th>Technology</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Frontend</strong></td><td>React 18, Vite, Tailwind CSS, Framer Motion, Lucide Icons</td></tr>
+      <tr><td><strong>Backend API</strong></td><td>Python FastAPI, SQLAlchemy, HTTPX</td></tr>
+      <tr><td><strong>AI Cluster</strong></td><td>Gemini (live auto-discovery), NVIDIA NIM, OpenRouter, OpenAI</td></tr>
+      <tr><td><strong>Face Detection</strong></td><td>OpenCV Haar Cascades (<code>opencv-python-headless</code>, opt-in)</td></tr>
+      <tr><td><strong>Voice</strong></td><td>Web Speech API (STT) &amp; SpeechSynthesis (TTS)</td></tr>
+      <tr><td><strong>Database</strong></td><td>PostgreSQL (pgAdmin compatible) with automatic local SQLite fallback</td></tr>
+    </tbody>
+  </table>
+
+  <h2>5. Security &amp; Privacy Controls</h2>
+  <ul>
+    <li><strong>Encryption at Rest:</strong> Fernet (AES-128-CBC + HMAC-SHA256) on messages, mood notes, and saved memories.</li>
+    <li><strong>Session Auth:</strong> Cryptographic Bearer tokens stored strictly as SHA-256 hashes; all user routes enforce ownership checks (IDOR protection).</li>
+    <li><strong>Upload Protection:</strong> Extension allowlist, size limits (10 MB img / 25 MB video / 15 MB audio), magic-byte validation, malware signature scan, and authenticated file serving/deletion.</li>
+    <li><strong>Hardening:</strong> Sliding-window rate limiting, XSS/control-char sanitization, OWASP security headers, and generic error responses (no secret/stack leaks).</li>
+  </ul>
+
+  <h2>6. Quick Start</h2>
+  <ul>
+    <li><strong>Backend:</strong> <code>cd c:\Users\PC\Desktop\unsaid\backend</code> → <code>pip install -r requirements.txt</code> → add <code>GEMINI_API_KEY</code> to <code>.env</code> → <code>uvicorn main:app --reload --port 8000</code></li>
+    <li><strong>Frontend:</strong> <code>cd c:\Users\PC\Desktop\unsaid\frontend</code> → <code>npm install</code> → <code>npm run dev</code> → open <code>http://localhost:5173</code></li>
+    <li><strong>Security Test:</strong> <code>cd c:\Users\PC\Desktop\unsaid\backend</code> → <code>python test_security.py</code></li>
+  </ul>
+
+  <div class="footer">
+    <span><strong>UNSAID</strong> · AI Emotional Support Platform</span>
+    <span>Built With 💙</span>
+  </div>
+</body>
+</html>
